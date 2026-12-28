@@ -18,7 +18,7 @@ updatedAt DateTime @updatedAt
 
 ## Tenant-owned models
 
-Everything that belongs to a company (clients, suppliers, machines, materials, budgets, work orders…):
+Everything that belongs to a company (clients, suppliers, operations, materials, budgets, work orders…):
 
 ```prisma
 companyId String
@@ -47,7 +47,7 @@ company   Company @relation(fields: [companyId], references: [id], onDelete: Cas
 pnpm --filter api prisma:migrate --name <snake_case_name>
 ```
 
-- Name describes the change: `company_and_user`, `clients`, `auth_tokens`, `machines_hourly_rate`.
+- Name describes the change: `company_and_user`, `clients`, `auth_tokens`, `operations_hourly_rate`.
 - Never edit a migration that has been applied or committed. Create a new one.
 - Commit the migration in the same commit as the schema change.
 - Run `pnpm --filter api prisma:generate` after every schema edit (Prisma 7 `migrate dev` does not regenerate the client).

@@ -36,6 +36,8 @@ src/
 e2e/                       Playwright specs
 ```
 
+This is the target layout. `app/(app)`, `app/(auth)`, `src/components/`, `src/lib/` and `src/types/` don't exist yet: create each one with its first file.
+
 - Import alias: `@/*` maps to the app root, so imports look like `@/src/services/api`.
 - Primitives: one file per component, no domain logic, accept `className` (applied last). Domain components (e.g. `BudgetStatusBadge`) live in `src/features/<domain>/`.
 - Don't create abstractions shared between two features until a third one needs them.
@@ -50,7 +52,7 @@ Paths are **English**, even when specs show Portuguese ones:
 | Budgets     | `/budgets`                                                             |
 | Work orders | `/work-orders`                                                         |
 | Inventory   | `/inventory`                                                           |
-| Machines    | `/machines`                                                            |
+| Operations  | `/operations`                                                          |
 | Clients     | `/clients`                                                             |
 | Suppliers   | `/suppliers`                                                           |
 | Settings    | `/settings`                                                            |
@@ -68,8 +70,9 @@ CRUD pattern: `/<resource>` (list), `/<resource>/new`, `/<resource>/[id]` (detai
 
 - Tailwind 4 CSS-first config: tokens are defined with `@theme` in `app/globals.css`. There is no `tailwind.config.js`.
 - Use tokens (`bg-canvas`, `bg-canvas-muted`, `text-ink`, `text-ink-muted`, `text-brand`, `border-line`), **never raw hex values** in components.
-- Brand: `#6F37E4`. Dark-mode canvas: `#101010`. Font: Sora (`next/font`). Light and dark mode via `next-themes` (`class` on `<html>`).
-- Visual direction: minimal, clear hierarchy, low noise, good information density. It should look like a real B2B SaaS, not a template.
+- Brand: `#005FB6`. Dark-mode canvas: `#101010`. Font: Sora (`next/font`). Light and dark mode via `next-themes` (`class` on `<html>`).
+- **Not set up yet.** The tokens, Sora and `next-themes` come with the visual identity / shell step. Until then the app has the create-next-app defaults (Geist, `--background` / `--foreground`).
+- Visual direction: minimal, clear hierarchy, low noise, good information density. Don't use cream or off-white backgrounds, italic accent words in headings, numbered "01/02/03" section labels, monospace labels or pill-shaped buttons.
 
 ## UI states and feedback
 

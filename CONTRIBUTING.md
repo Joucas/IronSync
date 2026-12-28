@@ -42,7 +42,7 @@ IronSync uses [Conventional Commits](https://www.conventionalcommits.org/).
 | `ci`   | Pipelines                                     |
 | `repo` | Root / monorepo config (Turbo, pnpm, tooling) |
 
-A feature that spans API and web uses the **domain** as scope: `auth`, `tenant`, `clients`, `suppliers`, `machines`, `inventory`, `budgets`, `work-orders`, `dashboard`, `settings`.
+A feature that spans API and web uses the **domain** as scope: `auth`, `tenant`, `clients`, `suppliers`, `operations`, `inventory`, `budgets`, `work-orders`, `dashboard`, `settings`.
 
 The scope may be omitted for repo-wide changes (e.g. `docs: update readme`).
 

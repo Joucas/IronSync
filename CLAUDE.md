@@ -1,6 +1,6 @@
 # IronSync ERP
 
-B2B multi-tenant SaaS ERP for small and mid-sized machining, metalworking and tooling shops. It covers clients, suppliers, machines, materials/inventory, budgets with cost calculation, and work orders. Every company (tenant) sees only its own data.
+B2B multi-tenant SaaS ERP for small and mid-sized machining, metalworking and tooling shops. It covers clients, suppliers, operations, materials/inventory, budgets with cost calculation, and work orders. Every company (tenant) sees only its own data.
 
 ## Stack
 
@@ -69,23 +69,22 @@ Nested files load automatically when working in that folder. Read the relevant o
 
 Specs and conversations are often in Portuguese. Use these names in code, routes and the database:
 
-| Portuguese              | English (code)         |
-| ----------------------- | ---------------------- |
-| Empresa                 | `Company` (the tenant) |
-| Usuário                 | `User`                 |
-| Cliente                 | `Client`               |
-| Fornecedor              | `Supplier`             |
-| Máquina                 | `Machine`              |
-| Valor/hora              | `hourlyRate`           |
-| Material / Produto      | `Material` / `Product` |
-| Estoque                 | `Inventory`            |
-| Movimentação de estoque | `InventoryMovement`    |
-| Orçamento               | `Budget`               |
-| Item do orçamento       | `BudgetItem`           |
-| Ordem de Serviço (OS)   | `WorkOrder`            |
-| Operação (processo)     | `Operation`            |
-| Peça                    | `Part`                 |
-| Configurações           | `Settings`             |
+| Portuguese              | English (code)                                                       |
+| ----------------------- | -------------------------------------------------------------------- |
+| Empresa                 | `Company` (the tenant)                                               |
+| Usuário                 | `User`                                                               |
+| Cliente                 | `Client`                                                             |
+| Fornecedor              | `Supplier`                                                           |
+| Valor/hora              | `hourlyRate`                                                         |
+| Material / Produto      | `Material` / `Product`                                               |
+| Estoque                 | `Inventory`                                                          |
+| Movimentação de estoque | `InventoryMovement`                                                  |
+| Orçamento               | `Budget`                                                             |
+| Item do orçamento       | `BudgetItem`                                                         |
+| Ordem de Serviço (OS)   | `WorkOrder`                                                          |
+| Operação / Máquina      | `Operation` (anything billed by the hour: machine, labor or service) |
+| Peça                    | `Part`                                                               |
+| Configurações           | `Settings`                                                           |
 
 Add a row whenever a new domain term appears.
 

@@ -82,7 +82,7 @@ src/
 
 ## Tenant rules (security, non-negotiable)
 
-- Get the tenant with `getTenant()` / `tenantWhere()` from `src/common/tenant/`. Never read `companyId` from the request body, params or query.
+- Get the tenant with `getTenant()` / `tenantWhere()` from `src/common/tenant/` (not built yet: the company/user step creates it). Never read `companyId` from the request body, params or query.
 - Read one row: `findFirst({ where: { id, ...tenantWhere() } })`. **Never** `findUnique({ where: { id } })` alone.
 - Lists, counts, updates and deletes are always filtered by `companyId`.
 - Create: `data: { ...dto, companyId: getTenant().companyId }`.
